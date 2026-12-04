@@ -1,0 +1,63 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 22-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Sep 23 02:00:01 2026
+# Process ID         : 23680
+# Current directory  : D:/academic assignment 2026/edge accel ai disseration
+# Command line       : vivado.exe -mode gui -source D:\academic assignment 2026\edge accel ai disseration\vivado\open_checkpoint.tcl -tclargs D:\academic assignment 2026\edge accel ai disseration\results\vivado\mac8\post_synthesis.dcp
+# Log file           : D:/academic assignment 2026/edge accel ai disseration/vivado.log
+# Journal file       : D:/academic assignment 2026/edge accel ai disseration\vivado.jou
+# Running On         : Nikesh-Lappy
+# Platform           : Windows 11
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 7 4800H with Radeon Graphics         
+# CPU Frequency      : 2895 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 33738 MB
+# Swap memory        : 42949 MB
+# Total Virtual      : 76687 MB
+# Available Virtual  : 17701 MB
+#-----------------------------------------------------------
+start_gui
+source {D:\academic assignment 2026\edge accel ai disseration\vivado\open_checkpoint.tcl}
+# if {[llength $argv] != 1} {error "Expected exactly one checkpoint path"}
+# set checkpoint [file normalize [lindex $argv 0]]
+# if {![file exists $checkpoint]} {error "Checkpoint does not exist: $checkpoint"}
+# open_checkpoint $checkpoint
+Command: open_checkpoint {D:/academic assignment 2026/edge accel ai disseration/results/vivado/mac8/post_synthesis.dcp}
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.054 . Memory (MB): peak = 1450.398 ; gain = 12.516
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.1/Vivado/data/ip'.
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.864 . Memory (MB): peak = 2099.637 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 29898 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 29 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'edge_accelerator_top' is not ideal for floorplanning, since the cellview 'dense_accelerator' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.491 . Memory (MB): peak = 2543.457 ; gain = 3.332
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.196 . Memory (MB): peak = 3524.902 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 19410 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 5 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 2 instances
+  RAM64M => RAM64M (RAMD64E(x4)): 19403 instances
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2026.1 (64-bit) build 6511674
+open_checkpoint: Time (s): cpu = 00:01:57 ; elapsed = 00:01:38 . Memory (MB): peak = 3738.539 ; gain = 2332.016
+# puts "[format {[EDGEACCEL][VIVADO] Opened checkpoint: %s} $checkpoint]"
+[EDGEACCEL][VIVADO] Opened checkpoint: D:/academic assignment 2026/edge accel ai disseration/results/vivado/mac8/post_synthesis.dcp
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Sep 23 02:08:58 2026...

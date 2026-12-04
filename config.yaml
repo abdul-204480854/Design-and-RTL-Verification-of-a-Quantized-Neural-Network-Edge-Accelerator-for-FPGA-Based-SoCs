@@ -1,0 +1,30 @@
+seed: 2026
+
+dataset:
+  train_samples: 54000
+  validation_samples: 6000
+  test_samples: 10000
+
+model:
+  input_size: 784
+  hidden_size: 64
+  output_size: 10
+
+training:
+  batch_size: 128
+  epochs: 10
+  learning_rate: 0.001
+  num_workers: 0
+
+quantization:
+  bits: 8
+  calibration_samples: 1024
+
+rtl:
+  parallel_macs: [1, 4, 8]
+  default_parallel_macs: 8
+  simulator: verilator
+
+fpga:
+  part: xc7z020clg400-1
+  clock_mhz: 100
